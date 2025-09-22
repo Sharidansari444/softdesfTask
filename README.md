@@ -7,8 +7,6 @@ A responsive Product Listing Page built with React, TypeScript, and Tailwind CSS
 ### 🎨 Design & UI
 - **Responsive Design**: Fully responsive across desktop (1024px+), tablet (768px), and mobile (320px+)
 - **Figma-Faithful**: Matches the provided Figma designs exactly
-- **Modern UI**: Clean, professional interface with smooth animations and transitions
-- **Accessibility**: Full keyboard navigation, ARIA attributes, and focus management
 
 ### 🛍️ Product Features
 - **Product Grid**: Responsive grid layout with hover effects
@@ -18,9 +16,7 @@ A responsive Product Listing Page built with React, TypeScript, and Tailwind CSS
 - **Quick Actions**: Wishlist, compare, and quick view functionality
 
 ### 🔍 Filtering & Sorting
-- **Advanced Filters**: Brand, color, price range, hot deals, and category filters
 - **Collapsible Sidebar**: Expandable filter sections with smooth animations
-- **Sorting Options**: Sort by name, price, or popularity (ascending/descending)
 - **URL Sync**: All filters and pagination state synced with URL parameters
 - **Reset Functionality**: Easy filter reset with one click
 
